@@ -2,6 +2,13 @@ import React from 'react';
 import { ChevronDown, Download, Github, Linkedin, Mail } from 'lucide-react';
 
 const Hero = () => {
+  const scrollToProjects = () => {
+    const projectsSection = document.getElementById('projects');
+    if (projectsSection) {
+      projectsSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section id="home" className="min-h-screen bg-white relative overflow-hidden">
       {/* Removed Background Pattern */}
@@ -40,19 +47,35 @@ const Hero = () => {
                 <Download size={20} />
                 Download Resume
               </a>
-              <button className="border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-blue-900 hover:text-white hover:shadow-lg">
+              <button 
+                onClick={scrollToProjects}
+                className="border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-blue-900 hover:text-white hover:shadow-lg"
+              >
                 View Projects
               </button>
             </div>
 
             <div className="flex gap-6 justify-center lg:justify-start">
-              <a href="#" className="text-blue-900 hover:text-blue-500 transition-colors group">
+              <a 
+                href="https://github.com/Venkat893828" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-blue-900 hover:text-blue-500 transition-colors group"
+              >
                 <Github size={24} className="group-hover:scale-110 transition-transform" />
               </a>
-              <a href="#" className="text-blue-900 hover:text-blue-500 transition-colors group">
+              <a 
+                href="https://www.linkedin.com/in/gondu-venkataramana" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-blue-900 hover:text-blue-500 transition-colors group"
+              >
                 <Linkedin size={24} className="group-hover:scale-110 transition-transform" />
               </a>
-              <a href="#" className="text-blue-900 hover:text-blue-500 transition-colors group">
+              <a 
+                href="mailto:venkataramanagondu893@gmail.com" 
+                className="text-blue-900 hover:text-blue-500 transition-colors group"
+              >
                 <Mail size={24} className="group-hover:scale-110 transition-transform" />
               </a>
             </div>

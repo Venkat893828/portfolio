@@ -13,6 +13,15 @@ const Projects = () => {
       featured: true
     },
     {
+      title: "Campus Canteen",
+      description: "Campus Canteen is a web application designed to streamline food ordering and management for college canteens. Features include menu browsing, order placement, real-time order tracking, and admin management. Built with React, Node.js, and MongoDB.",
+      image: "https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=800",
+      technologies: ["React", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
+      githubUrl: "https://github.com/Venkat893828/Campus-canteen",
+      liveUrl: "https://campus-canteen-umber.vercel.app",
+      featured: true
+    },
+    {
       title: "Typing Speed Test Web Application",
       description: "A mini project to help users measure their typing speed and accuracy. Features a responsive interface with randomly displayed paragraphs, calculates WPM, accuracy percentage, and provides real-time feedback with error highlighting and typing history tracking.",
       image: "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -21,7 +30,6 @@ const Projects = () => {
       liveUrl: "#",
       featured: false
     },
-
   ];
 
   const featuredProjects = projects.filter(project => project.featured);
